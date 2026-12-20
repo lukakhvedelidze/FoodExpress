@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ClassLibrary1/FoodExpress.Infrastructure.csproj" />
+  <Project Path="FoodExpress.Application/FoodExpress.Application.csproj" />
+  <Project Path="FoodExpress.Domain/FoodExpress.Domain.csproj" />
+  <Project Path="FoodExpress/FoodExpress.UI.csproj" />
+</Solution>
